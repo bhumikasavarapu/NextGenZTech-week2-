@@ -1,0 +1,13 @@
+Region,Sales,Customer_Age,Satisfaction_Score
+Region_A,250,23,4.2
+Region_A,300,28,4.5
+Region_A,150,26,3.8
+Region_A,400,30,4.9
+Region_A,220,22,4.0
+Region_A,850,25,4.8
+Region_B,180,35,3.2
+Region_B,210,42,3.5
+Region_B,190,38,3.1
+Region_B,230,45,3.9
+Region_B,160,32,2.8
+Region_B,900,40,4.7

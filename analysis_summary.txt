@@ -1,0 +1,10 @@
+WEEK 2 - STATISTICAL PLOTS & DISTRIBUTION ANALYSIS SUMMARY
+
+1. Sales Distribution & Skewness:
+   - The sales distribution shows a right-skewed pattern with most records between 150 and 400.
+
+2. Group Comparison (Region A vs Region B):
+   - Region B maintains a slightly higher median sales value compared to Region A.
+
+3. Outlier Detection:
+   - High-value sales around 850 (Region A) and 900 (Region B) serve as noticeable outliers in the dataset.
