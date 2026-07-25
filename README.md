@@ -1,5 +1,3 @@
-# NextGenZTech-week2-
-
 # NextGenZTech - Week 2: Statistical Plots & Distribution Analysis
 
 ## 📌 Overview
